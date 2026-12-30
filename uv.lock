@@ -1039,10 +1039,10 @@ requires-dist = [
     { name = "crawl4ai", marker = "extra == 'rag'", specifier = ">=0.3.745" },
     { name = "dappier", marker = "extra == 'all'", specifier = ">=0.3.3,<0.4" },
     { name = "dappier", marker = "extra == 'web-tools'", specifier = ">=0.3.3,<0.4" },
-    { name = "datacommons", marker = "extra == 'all'", specifier = ">=1.4.3,<2" },
-    { name = "datacommons", marker = "extra == 'data-tools'", specifier = ">=1.4.3,<2" },
-    { name = "datacommons-pandas", marker = "extra == 'all'", specifier = ">=0.0.3,<0.0.4" },
-    { name = "datacommons-pandas", marker = "extra == 'data-tools'", specifier = ">=0.0.3,<0.0.4" },
+    { name = "datacommons", marker = "extra == 'all'", specifier = "==1.4.4" },
+    { name = "datacommons", marker = "extra == 'data-tools'", specifier = "==1.4.4" },
+    { name = "datacommons-pandas", marker = "extra == 'all'", specifier = "==0.0.3" },
+    { name = "datacommons-pandas", marker = "extra == 'data-tools'", specifier = "==0.0.3" },
     { name = "datasets", marker = "extra == 'all'", specifier = ">=3,<4" },
     { name = "datasets", marker = "extra == 'huggingface'", specifier = ">=3,<4" },
     { name = "datasets", marker = "extra == 'owl'", specifier = ">=3,<4" },
@@ -1081,8 +1081,8 @@ requires-dist = [
     { name = "ffmpeg-python", marker = "extra == 'owl'", specifier = ">=0.2.0,<0.3" },
     { name = "firecrawl-py", marker = "extra == 'all'", specifier = ">=1.0.0,<2" },
     { name = "firecrawl-py", marker = "extra == 'web-tools'", specifier = ">=1.0.0,<2" },
-    { name = "fish-audio-sdk", marker = "extra == 'all'", specifier = ">=2024.12.5,<2025" },
-    { name = "fish-audio-sdk", marker = "extra == 'model-platforms'", specifier = ">=2024.12.5,<2025" },
+    { name = "fish-audio-sdk", marker = "extra == 'all'", specifier = "==2024.12.5" },
+    { name = "fish-audio-sdk", marker = "extra == 'model-platforms'", specifier = "==2024.12.5" },
     { name = "flask", marker = "extra == 'all'", specifier = ">=2.0" },
     { name = "flask", marker = "extra == 'dev'", specifier = ">=2.0" },
     { name = "google-api-python-client", marker = "extra == 'all'", specifier = "==2.166.0" },
@@ -1831,14 +1831,15 @@ wheels = [
 
 [[package]]
 name = "datacommons"
-version = "1.4.3"
+version = "1.4.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
+    { name = "requests" },
     { name = "six" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/25/6d/4fc9b08a784a542c3a7b5ecbc7f856ba2fdbe86ea236ffefc11dd976ecda/datacommons-1.4.3.tar.gz", hash = "sha256:4940a6ccdca7e571d5d4e094acab222adb967d83ca93877354b8396924e79d26", size = 17296, upload-time = "2020-11-10T23:28:55.436Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/25/36/12e64ec5931a48dd86dd930979bf323881652ddfdebf71e34810ec6ee798/datacommons-1.4.4.tar.gz", hash = "sha256:7f7f84181f6e8933cfd31f29078a06110c4ce9bcfc20340733edf59c5864dace", size = 17065, upload-time = "2026-01-12T22:39:32.428Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b9/34/15b15dbe8bafcfcefc61543088ba95a1ed617f3e635a840851dd7c51cddc/datacommons-1.4.3-py3-none-any.whl", hash = "sha256:fd75f626b45f717164f32bf0cf0a76775012917d46c2a75cbe94c9d7f8d14926", size = 46537, upload-time = "2020-11-10T23:28:53.128Z" },
+    { url = "https://files.pythonhosted.org/packages/fa/17/6313fcd1a8d93ee6311f3a83dc396753e32548f06dfbe479376ba99d66d7/datacommons-1.4.4-py3-none-any.whl", hash = "sha256:efd5acad708e56ac1216794e5efcf49134c1a7fb0de2034445a9a27ca7ce7ba4", size = 43688, upload-time = "2026-01-12T22:39:30.305Z" },
 ]
 
 [[package]]
